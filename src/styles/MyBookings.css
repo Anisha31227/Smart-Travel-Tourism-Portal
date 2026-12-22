@@ -1,0 +1,376 @@
+
+/* =================================
+   MY BOOKINGS PAGE
+================================= */
+
+.my-bookings-page {
+  min-height: 100vh;
+  padding: 60px 24px 80px;
+  background: #f5f7fb;
+  box-sizing: border-box;
+}
+
+.my-bookings-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.my-bookings-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.my-bookings-heading p {
+  color: #16856b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.my-bookings-heading h1 {
+  color: #172b4d;
+  font-size: 40px;
+  margin: 0 0 12px;
+}
+
+.my-bookings-heading span {
+  color: #718096;
+  font-size: 16px;
+}
+
+/* Booking Count */
+
+.booking-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.booking-count h3 {
+  color: #172b4d;
+  font-size: 21px;
+  margin: 0;
+}
+
+.booking-count span {
+  color: #16856b;
+  background: #e5f7ef;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Booking List */
+
+.my-booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Booking Card */
+
+.my-booking-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #edf0f4;
+  box-shadow: 0 6px 25px rgba(23, 43, 77, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.my-booking-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(23, 43, 77, 0.09);
+}
+
+/* Card Top */
+
+.my-booking-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.booking-status {
+  display: inline-block;
+  color: #16856b;
+  background: #e5f7ef;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.my-booking-top h2 {
+  color: #172b4d;
+  font-size: 27px;
+  margin: 13px 0 0;
+  overflow-wrap: anywhere;
+}
+
+/* Price */
+
+.booking-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.booking-price span {
+  color: #718096;
+  font-size: 13px;
+}
+
+.booking-price strong {
+  color: #16856b;
+  font-size: 27px;
+}
+
+/* Divider */
+
+.my-booking-divider {
+  height: 1px;
+  background: #edf0f4;
+  margin: 25px 0;
+}
+
+/* Booking Details */
+
+.my-booking-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 35px;
+}
+
+.my-booking-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.my-booking-detail span {
+  color: #718096;
+  font-size: 13px;
+}
+
+.my-booking-detail strong {
+  color: #344054;
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Card Footer */
+
+.my-booking-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid #edf0f4;
+  margin-top: 28px;
+  padding-top: 22px;
+}
+
+.my-booking-footer > span {
+  color: #718096;
+  font-size: 13px;
+}
+
+/* Cancel Button */
+
+.cancel-booking-btn {
+  padding: 12px 20px;
+  background: #fff1f0;
+  color: #d64545;
+  border: 1px solid #ffd6d2;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cancel-booking-btn:hover {
+  background: #d64545;
+  color: #ffffff;
+  border-color: #d64545;
+}
+
+/* =================================
+   EMPTY BOOKINGS
+================================= */
+
+.no-bookings {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 55px 30px;
+  background: #ffffff;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(23, 43, 77, 0.05);
+}
+
+.no-bookings-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #eaf1f5;
+  color: #173b53;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.no-bookings h2 {
+  color: #172b4d;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.no-bookings p {
+  color: #718096;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Explore Button */
+
+.explore-bookings-btn {
+  display: inline-block;
+  padding: 14px 24px;
+  background: #173b53;
+  color: #ffffff;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.explore-bookings-btn:hover {
+  background: #16856b;
+  transform: translateY(-2px);
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .my-bookings-page {
+    padding: 40px 18px 60px;
+  }
+
+  .my-bookings-heading h1 {
+    font-size: 33px;
+  }
+
+  .my-booking-card {
+    padding: 24px;
+  }
+
+  .my-booking-details {
+    gap: 22px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+  .my-bookings-page {
+    padding: 30px 13px 45px;
+  }
+
+  .my-bookings-heading {
+    margin-bottom: 30px;
+  }
+
+  .my-bookings-heading p {
+    font-size: 11px;
+  }
+
+  .my-bookings-heading h1 {
+    font-size: 28px;
+  }
+
+  .my-bookings-heading span {
+    font-size: 14px;
+  }
+
+  .booking-count h3 {
+    font-size: 17px;
+  }
+
+  .booking-count span {
+    font-size: 11px;
+    padding: 8px 11px;
+  }
+
+  .my-booking-card {
+    padding: 20px 16px;
+  }
+
+  .my-booking-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .my-booking-top h2 {
+    font-size: 23px;
+  }
+
+  .booking-price {
+    align-items: flex-start;
+  }
+
+  .booking-price strong {
+    font-size: 24px;
+  }
+
+  .my-booking-details {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .my-booking-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cancel-booking-btn {
+    width: 100%;
+  }
+
+  .no-bookings {
+    padding: 40px 18px;
+    margin: 25px auto;
+  }
+
+  .no-bookings h2 {
+    font-size: 22px;
+  }
+
+  .explore-bookings-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

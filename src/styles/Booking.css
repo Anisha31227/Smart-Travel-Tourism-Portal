@@ -1,0 +1,748 @@
+
+/* =====================================
+   BOOKING PAGE
+===================================== */
+
+.booking-page {
+  min-height: 100vh;
+  padding: 60px 24px 80px;
+  background: #f5f7fb;
+  box-sizing: border-box;
+}
+
+.booking-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.booking-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.booking-heading p {
+  color: #16856b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.booking-heading h1 {
+  color: #172b4d;
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.booking-heading span {
+  color: #718096;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   MAIN BOOKING LAYOUT
+===================================== */
+
+.booking-content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+/* =====================================
+   DESTINATION CARD
+===================================== */
+
+.booking-destination-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(23, 43, 77, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-destination-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(23, 43, 77, 0.12);
+}
+
+.booking-destination-card img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.destination-card-content {
+  padding: 28px;
+}
+
+.detail-label {
+  display: inline-block;
+  color: #16856b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.destination-card-content h2 {
+  color: #172b4d;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 13px 0 7px;
+  overflow-wrap: anywhere;
+}
+
+.destination-card-content p {
+  color: #718096;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Destination Price */
+
+.destination-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #edf0f4;
+  margin-top: 28px;
+  padding-top: 22px;
+}
+
+.destination-price span {
+  color: #526174;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.destination-price strong {
+  color: #16856b;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* =====================================
+   BOOKING FORM
+===================================== */
+
+.booking-form {
+  width: 100%;
+  padding: 34px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(23, 43, 77, 0.07);
+  box-sizing: border-box;
+}
+
+.booking-form h2 {
+  color: #172b4d;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.booking-form > p {
+  color: #718096;
+  font-size: 15px;
+  margin: 0 0 28px;
+  line-height: 1.6;
+}
+
+/* Form Labels */
+
+.booking-form label {
+  display: block;
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 19px 0 9px;
+}
+
+/* Input Fields */
+
+.booking-form input {
+  display: block;
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  background: #ffffff;
+  border: 1px solid #dce2ea;
+  border-radius: 9px;
+  color: #344054;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-form input::placeholder {
+  color: #9aa5b4;
+}
+
+.booking-form input:hover {
+  border-color: #aab8c8;
+}
+
+.booking-form input:focus {
+  border-color: #16856b;
+  box-shadow: 0 0 0 3px rgba(22, 133, 107, 0.12);
+}
+
+/* Confirm Button */
+
+.booking-submit-btn {
+  display: block;
+  width: 100%;
+  min-height: 51px;
+  margin-top: 30px;
+  padding: 14px 20px;
+  background: #173b53;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.booking-submit-btn:hover {
+  background: #16856b;
+  transform: translateY(-2px);
+}
+
+.booking-submit-btn:active {
+  transform: translateY(0);
+}
+
+/* =====================================
+   BOOKING SUCCESS PAGE
+===================================== */
+
+.booking-success-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.booking-success-card {
+  width: 100%;
+  max-width: 760px;
+  padding: 42px;
+  background: #ffffff;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(23, 43, 77, 0.08);
+  box-sizing: border-box;
+}
+
+/* Success Icon */
+
+.success-icon {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  background: #e5f7ef;
+  color: #16856b;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.success-label {
+  color: #16856b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.booking-success-card > h1 {
+  color: #172b4d;
+  font-size: 32px;
+  margin: 13px 0;
+}
+
+.success-message {
+  color: #718096;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Booking Reference */
+
+.booking-reference {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 17px 20px;
+  margin: 27px 0;
+  background: #f1f6f8;
+  border: 1px dashed #b9cbd3;
+  border-radius: 10px;
+}
+
+.booking-reference span {
+  color: #718096;
+  font-size: 14px;
+}
+
+.booking-reference strong {
+  color: #173b53;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Confirmation Destination */
+
+.confirmation-destination {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  margin-bottom: 25px;
+  background: #fafbfd;
+  border: 1px solid #edf0f4;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.confirmation-image {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.confirmation-destination h2 {
+  color: #172b4d;
+  font-size: 22px;
+  margin: 9px 0 5px;
+}
+
+.confirmation-destination p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =====================================
+   BOOKING SUMMARY
+===================================== */
+
+.booking-summary {
+  padding: 24px;
+  border: 1px solid #edf0f4;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.booking-summary h3 {
+  color: #172b4d;
+  font-size: 19px;
+  margin: 0 0 15px;
+}
+
+.summary-row,
+.summary-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 14px;
+}
+
+.summary-row span {
+  color: #718096;
+}
+
+.summary-row strong {
+  color: #344054;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.summary-price {
+  border-bottom: none;
+  padding-top: 20px;
+  font-size: 16px;
+}
+
+.summary-price span {
+  color: #344054;
+  font-weight: 600;
+}
+
+.summary-price strong {
+  color: #16856b;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* =====================================
+   SUCCESS PAGE BUTTONS
+===================================== */
+
+.contact-note {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 23px 0;
+}
+
+.confirmation-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.booking-btn,
+.print-btn {
+  display: inline-block;
+  min-height: 46px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #173b53;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: 0.25s ease;
+}
+
+.booking-btn:hover {
+  background: #16856b;
+  transform: translateY(-2px);
+}
+
+.print-btn {
+  background: #e9eef3;
+  color: #173b53;
+}
+
+.print-btn:hover {
+  background: #dce5ec;
+}
+
+/* =====================================
+   DESTINATION NOT FOUND
+===================================== */
+
+.booking-not-found {
+  min-height: 75vh;
+  padding: 30px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.booking-not-found h2 {
+  color: #172b4d;
+  font-size: 27px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .booking-page {
+    padding: 45px 20px 65px;
+  }
+
+  .booking-content {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 22px;
+  }
+
+  .booking-form {
+    padding: 25px;
+  }
+
+  .destination-card-content {
+    padding: 22px;
+  }
+
+  .booking-destination-card img {
+    height: 250px;
+  }
+
+  .booking-form h2 {
+    font-size: 23px;
+  }
+}
+
+/* =====================================
+   SMALL TABLET / MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+  .booking-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .booking-destination-card,
+  .booking-form {
+    width: 100%;
+  }
+
+  .booking-destination-card img {
+    height: 280px;
+  }
+
+  .booking-heading h1 {
+    font-size: 34px;
+  }
+
+  .booking-success-card {
+    padding: 30px 22px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+  .booking-page {
+    padding: 32px 14px 45px;
+  }
+
+  .booking-heading {
+    margin-bottom: 28px;
+  }
+
+  .booking-heading p {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .booking-heading h1 {
+    font-size: 29px;
+  }
+
+  .booking-heading span {
+    font-size: 14px;
+  }
+
+  .booking-destination-card img {
+    height: 220px;
+  }
+
+  .destination-card-content {
+    padding: 21px;
+  }
+
+  .destination-card-content h2 {
+    font-size: 24px;
+  }
+
+  .destination-price strong {
+    font-size: 22px;
+  }
+
+  .booking-form {
+    padding: 23px 18px;
+  }
+
+  .booking-form h2 {
+    font-size: 21px;
+  }
+
+  .booking-form > p {
+    font-size: 14px;
+    margin-bottom: 22px;
+  }
+
+  .booking-form label {
+    margin-top: 16px;
+  }
+
+  .booking-form input {
+    height: 47px;
+  }
+
+  .booking-submit-btn {
+    margin-top: 24px;
+  }
+
+  /* Success Page */
+
+  .booking-success-page {
+    padding: 25px 12px;
+  }
+
+  .booking-success-card {
+    padding: 26px 16px;
+    border-radius: 15px;
+  }
+
+  .success-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 35px;
+  }
+
+  .booking-success-card > h1 {
+    font-size: 24px;
+  }
+
+  .success-message {
+    font-size: 14px;
+  }
+
+  .booking-reference {
+    padding: 14px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .confirmation-destination {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px;
+  }
+
+  .confirmation-image {
+    width: 100%;
+    height: 185px;
+  }
+
+  .confirmation-destination h2 {
+    font-size: 20px;
+  }
+
+  .booking-summary {
+    padding: 18px 14px;
+  }
+
+  .summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .summary-row strong {
+    text-align: left;
+  }
+
+  .summary-price {
+    align-items: flex-start;
+  }
+
+  .summary-price strong {
+    font-size: 21px;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+  }
+
+  .booking-btn,
+  .print-btn {
+    width: 100%;
+  }
+}
+
+/* =====================================
+   PRINT BOOKING CONFIRMATION
+===================================== */
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .booking-success-page {
+    min-height: auto;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .booking-success-card {
+    max-width: 100%;
+    padding: 20px;
+    box-shadow: none;
+  }
+
+  .confirmation-actions {
+    display: none;
+  }
+}
+
+/* FINAL BOOKING ALIGNMENT FIX */
+
+.booking-content {
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start !important;
+  gap: 32px;
+}
+
+.booking-destination-card {
+  margin: 0 !important;
+  align-self: start !important;
+}
+
+.booking-form {
+  display: block !important;
+  width: 100%;
+  margin: 0 !important;
+  padding: 32px !important;
+  align-self: start !important;
+  box-sizing: border-box;
+}
+
+.booking-form h2 {
+  margin: 0 0 8px !important;
+}
+
+.booking-form > p {
+  margin: 0 0 20px !important;
+}
+
+.booking-form label {
+  margin: 16px 0 8px !important;
+}
+
+.booking-form input {
+  margin: 0 !important;
+}
+
+@media (max-width: 700px) {
+  .booking-content {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
+    "location": "Goa, India",
+    "category": "Beach",
+    "description": "Enjoy beautiful beaches, water sports and amazing sunsets.",
+    "price": 8000
+  },
+  {
+    "id": 2,
+    "name": "Mahabaleshwar",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=800",
+    "location": "Maharashtra, India",
+    "category": "Hill Station",
+    "description": "Explore green hills, strawberry farms and beautiful viewpoints.",
+    "price": 5000
+  },
+  {
+    "id": 3,
+    "name": "Kerala",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
+    "location": "Kerala, India",
+    "category": "Nature",
+    "description": "Experience peaceful backwaters, greenery and nature.",
+    "price": 10000
+  },
+  {
+    "id": 4,
+    "name": "Manali",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
+    "location": "Himachal Pradesh, India",
+    "category": "Hill Station",
+    "description": "Discover mountains, snow and beautiful valleys.",
+    "price": 12000
+  },
+  {
+    "id": 5,
+    "name": "Jaipur",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800",
+    "location": "Rajasthan, India",
+    "category": "Heritage",
+    "description": "Explore royal palaces, forts and the beautiful Pink City.",
+    "price": 9000
+  },
+  {
+    "id": 6,
+    "name": "Ladakh",
+    "image": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?w=800",
+    "location": "Ladakh, India",
+    "category": "Adventure",
+    "description": "Enjoy mountain landscapes, beautiful lakes and adventure rides.",
+    "price": 18000
+  },
+  {
+    "id": 7,
+    "name": "Mumbai",
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800",
+    "location": "Maharashtra, India",
+    "category": "City",
+    "description": "Discover the Gateway of India, Marine Drive and city life.",
+    "price": 6000
+  },
+  {
+    "id": 8,
+    "name": "Agra",
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800",
+    "location": "Uttar Pradesh, India",
+    "category": "Heritage",
+    "description": "Visit the iconic Taj Mahal and explore Mughal architecture.",
+    "price": 7000
+  },
+  {
+    "id": 9,
+    "name": "Udaipur",
+    "image": "https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=800",
+    "location": "Rajasthan, India",
+    "category": "Heritage",
+    "description": "Experience beautiful lakes, palaces and romantic views.",
+    "price": 10000
+  },
+  {
+    "id": 10,
+    "name": "Darjeeling",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800",
+    "location": "West Bengal, India",
+    "category": "Hill Station",
+    "description": "Enjoy tea gardens, mountain views and scenic toy train rides.",
+    "price": 11000
+  },
+  {
+    "id": 11,
+    "name": "Rishikesh",
+    "image": "https://www.trawell.in/admin/images/upload/148894336Rishikesh_Ram_Jhula_Main.jpg",
+    "location": "Uttarakhand, India",
+    "category": "Adventure",
+    "description": "Enjoy river rafting, yoga and beautiful mountain views.",
+    "price": 7500
+  },
+  {
+    "id": 12,
+    "name": "Shimla",
+    "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358?w=800",
+    "location": "Himachal Pradesh, India",
+    "category": "Hill Station",
+    "description": "Explore snowy mountains, beautiful hills and Mall Road.",
+    "price": 9500
+  },
+  {
+    "id": 13,
+    "name": "Ooty",
+    "image": "https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=800",
+    "location": "Tamil Nadu, India",
+    "category": "Hill Station",
+    "description": "Discover green tea gardens and peaceful hill stations.",
+    "price": 8500
+  },
+  {
+    "id": 14,
+    "name": "Mysore",
+    "image": "https://images.unsplash.com/photo-1600112356915-089abb8fc71a?w=800",
+    "location": "Karnataka, India",
+    "category": "Heritage",
+    "description": "Visit grand palaces and experience beautiful heritage sites.",
+    "price": 6500
+  },
+  {
+    "id": 15,
+    "name": "Amritsar",
+    "image": "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?w=800",
+    "location": "Punjab, India",
+    "category": "Heritage",
+    "description": "Visit the Golden Temple and explore Punjabi culture.",
+    "price": 7000
+  },
+  {
+    "id": 16,
+    "name": "Varanasi",
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800",
+    "location": "Uttar Pradesh, India",
+    "category": "Heritage",
+    "description": "Experience the Ganga Ghats and ancient city culture.",
+    "price": 6000
+  },
+  {
+    "id": 17,
+    "name": "Andaman Islands",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800",
+    "location": "Andaman and Nicobar Islands, India",
+    "category": "Island",
+    "description": "Enjoy crystal-clear water, beaches and water activities.",
+    "price": 22000
+  },
+  {
+    "id": 18,
+    "name": "Coorg",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969?w=800",
+    "location": "Karnataka, India",
+    "category": "Nature",
+    "description": "Explore coffee plantations, forests and waterfalls.",
+    "price": 9000
+  },
+  {
+    "id": 19,
+    "name": "Pondicherry",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800",
+    "location": "Puducherry, India",
+    "category": "Beach",
+    "description": "Discover colourful streets, French architecture and beaches.",
+    "price": 8000
+  },
+  {
+    "id": 20,
+    "name": "Lakshadweep",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800",
+    "location": "Lakshadweep, India",
+    "category": "Island",
+    "description": "Enjoy tropical islands, blue lagoons and peaceful beaches.",
+    "price": 25000
+  }
+]

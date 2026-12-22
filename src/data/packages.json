@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "name": "Goa Beach Holiday",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
+    "duration": "3 Days / 2 Nights",
+    "description": "Enjoy beautiful beaches, water sports and relaxing evenings.",
+    "price": 8000
+  },
+  {
+    "id": 2,
+    "name": "Kerala Nature Tour",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
+    "duration": "5 Days / 4 Nights",
+    "description": "Explore peaceful backwaters and beautiful green landscapes.",
+    "price": 12000
+  },
+  {
+    "id": 3,
+    "name": "Manali Adventure",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
+    "duration": "4 Days / 3 Nights",
+    "description": "Experience mountain views, adventure activities and snowfall.",
+    "price": 15000
+  }
+]
