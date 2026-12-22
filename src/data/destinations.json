@@ -7,7 +7,11 @@
     "location": "Goa, India",
     "category": "Beach",
     "description": "Enjoy beautiful beaches, water sports and amazing sunsets.",
-    "price": 8000
+    "price": 8000,
+    "attractions": ["Baga Beach", "Calangute Beach", "Fort Aguada", "Dudhsagar Waterfalls"],
+    "bestTimeToVisit": "November to February",
+    "estimatedBudget": "₹8,000 - ₹12,000 per person",
+    "travelInformation": "Reach Goa by flight, train or bus. Local travel is available through taxis, buses and rental bikes."
   },
   {
     "id": 2,
@@ -16,7 +20,11 @@
     "location": "Maharashtra, India",
     "category": "Hill Station",
     "description": "Explore green hills, strawberry farms and beautiful viewpoints.",
-    "price": 5000
+    "price": 5000,
+    "attractions": ["Venna Lake", "Mapro Garden", "Arthur's Seat", "Pratapgad Fort"],
+    "bestTimeToVisit": "October to June",
+    "estimatedBudget": "₹5,000 - ₹8,000 per person",
+    "travelInformation": "Reach by road from Pune or Mumbai. Buses, private taxis and local cabs are available."
   },
   {
     "id": 3,
@@ -25,7 +33,11 @@
     "location": "Kerala, India",
     "category": "Nature",
     "description": "Experience peaceful backwaters, greenery and nature.",
-    "price": 10000
+    "price": 10000,
+    "attractions": ["Alleppey Backwaters", "Munnar", "Kovalam Beach", "Thekkady"],
+    "bestTimeToVisit": "September to March",
+    "estimatedBudget": "₹10,000 - ₹18,000 per person",
+    "travelInformation": "Reach Kerala by flight or train. Buses, taxis and houseboats are popular travel options."
   },
   {
     "id": 4,
@@ -34,7 +46,11 @@
     "location": "Himachal Pradesh, India",
     "category": "Hill Station",
     "description": "Discover mountains, snow and beautiful valleys.",
-    "price": 12000
+    "price": 12000,
+    "attractions": ["Solang Valley", "Rohtang Pass", "Hadimba Temple", "Old Manali"],
+    "bestTimeToVisit": "March to June and December to February",
+    "estimatedBudget": "₹12,000 - ₹20,000 per person",
+    "travelInformation": "Reach by bus from Delhi or Chandigarh. The nearest major airport is Bhuntar. Local taxis are available."
   },
   {
     "id": 5,
@@ -43,7 +59,11 @@
     "location": "Rajasthan, India",
     "category": "Heritage",
     "description": "Explore royal palaces, forts and the beautiful Pink City.",
-    "price": 9000
+    "price": 9000,
+    "attractions": ["Hawa Mahal", "Amber Fort", "City Palace", "Jantar Mantar"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹9,000 - ₹15,000 per person",
+    "travelInformation": "Jaipur is accessible by flight, train and bus. Auto-rickshaws, taxis and local buses are available."
   },
   {
     "id": 6,
@@ -52,7 +72,11 @@
     "location": "Ladakh, India",
     "category": "Adventure",
     "description": "Enjoy mountain landscapes, beautiful lakes and adventure rides.",
-    "price": 18000
+    "price": 18000,
+    "attractions": ["Pangong Lake", "Nubra Valley", "Magnetic Hill", "Shanti Stupa"],
+    "bestTimeToVisit": "May to September",
+    "estimatedBudget": "₹18,000 - ₹30,000 per person",
+    "travelInformation": "Reach Leh by flight or seasonal road routes. Local taxis and permitted tour vehicles are available."
   },
   {
     "id": 7,
@@ -61,7 +85,11 @@
     "location": "Maharashtra, India",
     "category": "City",
     "description": "Discover the Gateway of India, Marine Drive and city life.",
-    "price": 6000
+    "price": 6000,
+    "attractions": ["Gateway of India", "Marine Drive", "Elephanta Caves", "Juhu Beach"],
+    "bestTimeToVisit": "October to February",
+    "estimatedBudget": "₹6,000 - ₹10,000 per person",
+    "travelInformation": "Mumbai is accessible by flight, train and road. Local trains, metro, buses and taxis are available."
   },
   {
     "id": 8,
@@ -70,7 +98,11 @@
     "location": "Uttar Pradesh, India",
     "category": "Heritage",
     "description": "Visit the iconic Taj Mahal and explore Mughal architecture.",
-    "price": 7000
+    "price": 7000,
+    "attractions": ["Taj Mahal", "Agra Fort", "Mehtab Bagh", "Fatehpur Sikri"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹7,000 - ₹11,000 per person",
+    "travelInformation": "Reach Agra by train, bus or road. Auto-rickshaws, taxis and local transport are available."
   },
   {
     "id": 9,
@@ -79,7 +111,11 @@
     "location": "Rajasthan, India",
     "category": "Heritage",
     "description": "Experience beautiful lakes, palaces and romantic views.",
-    "price": 10000
+    "price": 10000,
+    "attractions": ["City Palace", "Lake Pichola", "Fateh Sagar Lake", "Jag Mandir"],
+    "bestTimeToVisit": "September to March",
+    "estimatedBudget": "₹10,000 - ₹16,000 per person",
+    "travelInformation": "Reach by flight, train or bus. Local taxis, auto-rickshaws and boat rides are available."
   },
   {
     "id": 10,
@@ -88,7 +124,11 @@
     "location": "West Bengal, India",
     "category": "Hill Station",
     "description": "Enjoy tea gardens, mountain views and scenic toy train rides.",
-    "price": 11000
+    "price": 11000,
+    "attractions": ["Tiger Hill", "Batasia Loop", "Tea Gardens", "Peace Pagoda"],
+    "bestTimeToVisit": "March to May and October to November",
+    "estimatedBudget": "₹11,000 - ₹17,000 per person",
+    "travelInformation": "Reach through Bagdogra Airport or New Jalpaiguri Railway Station. Shared jeeps and taxis are available."
   },
   {
     "id": 11,
@@ -97,7 +137,11 @@
     "location": "Uttarakhand, India",
     "category": "Adventure",
     "description": "Enjoy river rafting, yoga and beautiful mountain views.",
-    "price": 7500
+    "price": 7500,
+    "attractions": ["Laxman Jhula", "Ram Jhula", "Triveni Ghat", "Neer Garh Waterfall"],
+    "bestTimeToVisit": "September to November and March to May",
+    "estimatedBudget": "₹7,500 - ₹12,000 per person",
+    "travelInformation": "Reach by road from Dehradun or Haridwar. Buses, taxis and auto-rickshaws are available."
   },
   {
     "id": 12,
@@ -106,7 +150,11 @@
     "location": "Himachal Pradesh, India",
     "category": "Hill Station",
     "description": "Explore snowy mountains, beautiful hills and Mall Road.",
-    "price": 9500
+    "price": 9500,
+    "attractions": ["Mall Road", "Kufri", "Jakhoo Temple", "The Ridge"],
+    "bestTimeToVisit": "March to June and December to January",
+    "estimatedBudget": "₹9,500 - ₹15,000 per person",
+    "travelInformation": "Reach by road from Chandigarh or by train via the Kalka-Shimla route. Local taxis and buses are available."
   },
   {
     "id": 13,
@@ -115,7 +163,11 @@
     "location": "Tamil Nadu, India",
     "category": "Hill Station",
     "description": "Discover green tea gardens and peaceful hill stations.",
-    "price": 8500
+    "price": 8500,
+    "attractions": ["Ooty Lake", "Botanical Garden", "Doddabetta Peak", "Nilgiri Mountain Railway"],
+    "bestTimeToVisit": "October to June",
+    "estimatedBudget": "₹8,500 - ₹13,000 per person",
+    "travelInformation": "Reach by road from Coimbatore. The nearest major railway station is Mettupalayam. Buses and taxis are available."
   },
   {
     "id": 14,
@@ -124,7 +176,11 @@
     "location": "Karnataka, India",
     "category": "Heritage",
     "description": "Visit grand palaces and experience beautiful heritage sites.",
-    "price": 6500
+    "price": 6500,
+    "attractions": ["Mysore Palace", "Chamundi Hills", "Brindavan Gardens", "St. Philomena's Church"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹6,500 - ₹10,000 per person",
+    "travelInformation": "Reach by train, bus or road from Bengaluru. Local buses, auto-rickshaws and taxis are available."
   },
   {
     "id": 15,
@@ -133,7 +189,11 @@
     "location": "Punjab, India",
     "category": "Heritage",
     "description": "Visit the Golden Temple and explore Punjabi culture.",
-    "price": 7000
+    "price": 7000,
+    "attractions": ["Golden Temple", "Jallianwala Bagh", "Wagah Border", "Partition Museum"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹7,000 - ₹11,000 per person",
+    "travelInformation": "Reach by flight, train or bus. Auto-rickshaws, taxis and local buses are available."
   },
   {
     "id": 16,
@@ -142,7 +202,11 @@
     "location": "Uttar Pradesh, India",
     "category": "Heritage",
     "description": "Experience the Ganga Ghats and ancient city culture.",
-    "price": 6000
+    "price": 6000,
+    "attractions": ["Dashashwamedh Ghat", "Kashi Vishwanath Temple", "Assi Ghat", "Sarnath"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹6,000 - ₹10,000 per person",
+    "travelInformation": "Reach by flight, train or bus. Auto-rickshaws, e-rickshaws and boats are popular transport options."
   },
   {
     "id": 17,
@@ -151,7 +215,11 @@
     "location": "Andaman and Nicobar Islands, India",
     "category": "Island",
     "description": "Enjoy crystal-clear water, beaches and water activities.",
-    "price": 22000
+    "price": 22000,
+    "attractions": ["Radhanagar Beach", "Cellular Jail", "Elephant Beach", "Ross Island"],
+    "bestTimeToVisit": "October to May",
+    "estimatedBudget": "₹22,000 - ₹35,000 per person",
+    "travelInformation": "Reach Port Blair by flight or passenger ship. Ferries connect major islands. Local taxis and buses are available."
   },
   {
     "id": 18,
@@ -160,7 +228,11 @@
     "location": "Karnataka, India",
     "category": "Nature",
     "description": "Explore coffee plantations, forests and waterfalls.",
-    "price": 9000
+    "price": 9000,
+    "attractions": ["Abbey Falls", "Raja's Seat", "Dubare Elephant Camp", "Talacauvery"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹9,000 - ₹14,000 per person",
+    "travelInformation": "Reach by road from Mysore or Bengaluru. The nearest major railway station is Mysore. Taxis and buses are available."
   },
   {
     "id": 19,
@@ -169,7 +241,11 @@
     "location": "Puducherry, India",
     "category": "Beach",
     "description": "Discover colourful streets, French architecture and beaches.",
-    "price": 8000
+    "price": 8000,
+    "attractions": ["Promenade Beach", "Paradise Beach", "Auroville", "French Quarter"],
+    "bestTimeToVisit": "October to March",
+    "estimatedBudget": "₹8,000 - ₹13,000 per person",
+    "travelInformation": "Reach by road from Chennai or by train. Buses, taxis and rental scooters are available."
   },
   {
     "id": 20,
@@ -178,6 +254,10 @@
     "location": "Lakshadweep, India",
     "category": "Island",
     "description": "Enjoy tropical islands, blue lagoons and peaceful beaches.",
-    "price": 25000
+    "price": 25000,
+    "attractions": ["Agatti Island", "Bangaram Island", "Kavaratti Island", "Minicoy Island"],
+    "bestTimeToVisit": "October to May",
+    "estimatedBudget": "₹25,000 - ₹40,000 per person",
+    "travelInformation": "Reach by flight to Agatti or passenger ship from Kochi. Entry permits and island travel arrangements are required."
   }
 ]

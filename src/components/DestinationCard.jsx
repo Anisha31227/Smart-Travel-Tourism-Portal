@@ -15,30 +15,35 @@ function DestinationCard(props) {
 
         <h2>{props.name}</h2>
 
-        <p className="location">
-          {props.location}
+        <p className="location">{props.location}</p>
+
+        <p className="destination-description">
+          {props.description}
         </p>
 
-        <p>{props.description}</p>
+        <h3>
+          Estimated Price: ₹{Number(props.price).toLocaleString("en-IN")}
+        </h3>
 
-        <h3>Estimated Price: ₹{props.price}</h3>
+        <div className="destination-actions">
 
-        <button
-          className="favorite-btn"
-          onClick={() => props.onFavorite(props.id)}
-        >
-          {props.isFavorite ? "Remove Favorite" : "Add to Favorites"}
-        </button>
+          <button
+            className="favorite-btn"
+            onClick={() => props.onFavorite(props.id)}
+          >
+            {props.isFavorite ? "Remove Favorite" : "Add to Favorites"}
+          </button>
 
-        <Link
-          to={`/destination/${props.id}`}
-          className="details-btn"
-        >
-          View Details
-        </Link>
+          <Link
+            to={`/destination/${props.id}`}
+            className="details-btn"
+          >
+            View Details
+          </Link>
+
+        </div>
 
       </div>
-
     </div>
   );
 }
