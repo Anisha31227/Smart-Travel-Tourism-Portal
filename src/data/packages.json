@@ -23,5 +23,13 @@
     "duration": "4 Days / 3 Nights",
     "description": "Experience mountain views, adventure activities and snowfall.",
     "price": 15000
-  }
+  },
+  {
+  "id": 4,
+  "name": "Mahabaleshwar Hill Station",
+  "image": "https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800",
+  "duration": "2 Days / 1 Night",
+  "description": "Explore beautiful hills, waterfalls, strawberry farms and scenic viewpoints.",
+  "price": 6000
+}
 ]

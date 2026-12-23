@@ -153,31 +153,36 @@ function DestinationList() {
         Showing {filteredDestinations.length} destinations
       </p>
 
-      {/* Destination Cards */}
-      <div className="destination-list">
-        {filteredDestinations.length > 0 ? (
-          filteredDestinations.map((destination) => (
-            <DestinationCard
-              key={destination.id}
-              id={destination.id}
-              name={destination.name}
-              image={destination.image}
-              location={destination.location}
-              description={destination.description}
-              price={destination.price}
-              isFavorite={favorites.includes(destination.id)}
-              onFavorite={handleFavorite}
-            />
-          ))
-        ) : (
-          <div className="no-results">
-            <h2>No Destinations Found!</h2>
-            <p>Try another search or change your filters.</p>
-          </div>
-        )}
-      </div>
+{/* Destination Cards */}
+<div className="destination-list">
+  {destinations.length === 0 ? (
+    <div className="no-results">
+      <h2>No Destinations Available!</h2>
+      <p>New travel destinations will be added soon.</p>
     </div>
-  );
+  ) : filteredDestinations.length > 0 ? (
+    filteredDestinations.map((destination) => (
+      <DestinationCard
+        key={destination.id}
+        id={destination.id}
+        name={destination.name}
+        image={destination.image}
+        location={destination.location}
+        description={destination.description}
+        price={destination.price}
+        isFavorite={favorites.includes(destination.id)}
+        onFavorite={handleFavorite}
+      />
+    ))
+  ) : (
+    <div className="no-results">
+      <h2>No Destinations Found!</h2>
+      <p>Try another search or change your filters.</p>
+    </div>
+  )}
+</div>
+</div>
+);
 }
 
 export default DestinationList;
