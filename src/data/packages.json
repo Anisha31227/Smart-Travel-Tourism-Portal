@@ -6,7 +6,13 @@
     "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
     "duration": "3 Days / 2 Nights",
     "description": "Enjoy beautiful beaches, water sports and relaxing evenings.",
-    "price": 8000
+    "price": 8000,
+    "destination": "Goa",
+    "highlights": [
+      "Baga Beach",
+      "Water Sports",
+      "Dudhsagar Falls"
+    ]
   },
   {
     "id": 2,
@@ -14,7 +20,13 @@
     "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
     "duration": "5 Days / 4 Nights",
     "description": "Explore peaceful backwaters and beautiful green landscapes.",
-    "price": 12000
+    "price": 12000,
+    "destination": "Kerala",
+    "highlights": [
+      "Alleppey Backwaters",
+      "Munnar Tea Gardens",
+      "Houseboat Stay"
+    ]
   },
   {
     "id": 3,
@@ -22,14 +34,26 @@
     "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
     "duration": "4 Days / 3 Nights",
     "description": "Experience mountain views, adventure activities and snowfall.",
-    "price": 15000
+    "price": 15000,
+    "destination": "Manali",
+    "highlights": [
+      "Solang Valley",
+      "Rohtang Pass",
+      "Mountain Adventure"
+    ]
   },
   {
-  "id": 4,
-  "name": "Mahabaleshwar Hill Station",
-  "image": "https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800",
-  "duration": "2 Days / 1 Night",
-  "description": "Explore beautiful hills, waterfalls, strawberry farms and scenic viewpoints.",
-  "price": 6000
-}
+    "id": 4,
+    "name": "Mahabaleshwar Hill Station",
+    "image": "https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800",
+    "duration": "2 Days / 1 Night",
+    "description": "Explore beautiful hills, waterfalls, strawberry farms and scenic viewpoints.",
+    "price": 6000,
+    "destination": "Mahabaleshwar",
+    "highlights": [
+      "Venna Lake",
+      "Mapro Garden",
+      "Arthur Seat Point"
+    ]
+  }
 ]

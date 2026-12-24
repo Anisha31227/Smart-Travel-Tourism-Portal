@@ -1,10 +1,13 @@
 
-import packages from "../data/packages.json";
 import PackageCard from "./PackageCard";
 
-function PackageList() {
+function PackageList(props) {
+
+  const packages = props.packages;
+
   return (
     <div className="package-list">
+
       {packages.length > 0 ? (
         packages.map((tourPackage) => (
           <PackageCard
@@ -14,14 +17,17 @@ function PackageList() {
             duration={tourPackage.duration}
             description={tourPackage.description}
             price={tourPackage.price}
+            destination={tourPackage.destination}
+            highlights={tourPackage.highlights}
           />
         ))
       ) : (
         <div className="no-results">
-          <h2>No Tour Packages Available!</h2>
-          <p>Please check back later for exciting travel packages.</p>
+          <h2>No Tour Packages Found!</h2>
+          <p>Try changing your price or duration filters.</p>
         </div>
       )}
+
     </div>
   );
 }
